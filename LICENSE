@@ -1,0 +1,10 @@
+Copyright (c) 2026 WavWeft Studio. All rights reserved.
+
+This repository contains public documentation, screenshots, changelogs, and
+community issue templates for WavWeft Studio (https://wavweft.pages.dev/).
+
+The WavWeft Studio web application source code is proprietary and is NOT
+included or licensed under an open-source license in this repository.
+
+Third-party sampled instrument libraries and open audio resources loaded
+client-side by the web application retain their own upstream licenses.

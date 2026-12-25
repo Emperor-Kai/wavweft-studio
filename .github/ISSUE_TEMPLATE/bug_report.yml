@@ -1,0 +1,44 @@
+name: Bug Report
+description: Report an audio, UI, MIDI, or export issue in WavWeft Studio
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Briefly describe the bug and what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Studio Room / URL
+      placeholder: e.g. https://wavweft.pages.dev/ or /raag-yaman-synth
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Browser, OS & Device
+      placeholder: e.g. Chrome 131 on Android / Safari on iOS / Firefox on Windows
+    validations:
+      required: true
+  - type: dropdown
+    id: input_mode
+    attributes:
+      label: Input Method
+      options:
+        - Touch Screen
+        - Mouse / QWERTY Keyboard
+        - USB / Bluetooth MIDI Controller
+        - Not Applicable
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+        3. Notice ...
+    validations:
+      required: true

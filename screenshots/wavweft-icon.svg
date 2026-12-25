@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121722"/>
+      <stop offset="100%" stop-color="#0A0D12"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="76" fill="none" stroke="#232B3B" stroke-width="10"/>
+  <path d="M68 276 C108 170, 146 170, 182 276 C218 382, 246 144, 282 256 C318 368, 352 174, 392 256 C414 300, 430 286, 444 256"
+        fill="none" stroke="url(#wave)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="152" cy="144" r="14" fill="#38BDF8"/>
+  <circle cx="256" cy="144" r="14" fill="#10B981"/>
+  <circle cx="360" cy="144" r="14" fill="#F59E0B"/>
+  <text x="256" y="424" text-anchor="middle" font-family="monospace, sans-serif" font-size="68" font-weight="800" fill="#F1F5F9" letter-spacing="8">WW</text>
+</svg>
