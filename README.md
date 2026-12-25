@@ -12,7 +12,6 @@ Play right in mobile Chrome or on a desktop MIDI keyboard — no account, no sig
 [![Explore Presets](https://img.shields.io/badge/Explore-15%20Playable%20Presets-10B981?style=for-the-badge)](https://wavweft.pages.dev/explore)
 [![Complete Guide](https://img.shields.io/badge/Docs-v33%20Guide-F59E0B?style=for-the-badge)](https://wavweft.pages.dev/guide)
 [![Product Hunt](https://img.shields.io/badge/Product%20Hunt-WavWeft%20Studio-DA552F?style=for-the-badge)](https://www.producthunt.com/products/wavweft-studio)
-[![Megachef](https://img.shields.io/badge/Megachef-Gallery%20Page-22D3EE?style=for-the-badge)](https://megachef.ai/project/PGW8d6NOon)
 
 </div>
 
@@ -81,7 +80,6 @@ Play right in mobile Chrome or on a desktop MIDI keyboard — no account, no sig
 - **Report a Bug:** [Open a Bug Report](../../issues/new?template=bug_report.yml)
 - **Request a Feature / Instrument / Raag:** [Open a Feature Request](../../issues/new?template=feature_request.yml)
 - **Product Hunt:** [Join the discussion on Product Hunt](https://www.producthunt.com/products/wavweft-studio)
-- **Megachef:** [View the gallery showcase on Megachef](https://megachef.ai/project/PGW8d6NOon)
 - **Full Documentation:** [wavweft.pages.dev/guide](https://wavweft.pages.dev/guide)
 
 ---
